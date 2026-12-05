@@ -21,6 +21,12 @@ def resolve_output_path():
 
 def main():
     path = resolve_output_path()
+    # Validation guard: the entry line must be a single clean UTF-8 line.
+    if not (1 <= len(LINE) <= 160):
+        raise ValueError("entry line length out of range: %d" % len(LINE))
+    if LINE.strip() != LINE:
+        raise ValueError("entry line has leading/trailing whitespace")
+    LINE.encode("utf-8")
     with open(path, "w", encoding="utf-8") as fh:
         fh.write(LINE)
     os.chmod(path, 0o644)
