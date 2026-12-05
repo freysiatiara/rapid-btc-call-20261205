@@ -1,4 +1,4 @@
-# Rapid BTC Call Sprint
+# rapid-btc-call-20261205
 
 One-line Bitcoin price call for the make.fun bounty: https://make.fun/bounty/u-anii-rapid-btc-call-sprint-5befcdb8
 
